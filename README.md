@@ -248,3 +248,12 @@ cd frontend && pnpm test 2>&1 | tee frontend-test-output.txt
 ```
 
 Or take a screenshot of the terminal after running `pnpm test` in each directory — the final summary line shows `Tests X passed (X)`.
+
+### Output
+
+![Test output](OUTPUT_CLI.png)
+
+Backend: **12 passed** (3 files — `students`, `tasks`, `middleware`)  
+Frontend: **12 passed** (3 files — `MessagesPanel`, `UrgencyBadge`, `TaskItem`)
+
+> The `stderr` block in the backend output is expected — it's the `errorHandler` middleware logging the intentional error thrown by the `/boom` test route.
